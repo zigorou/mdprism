@@ -16,3 +16,12 @@ Thumbs.db
 /dist/
 /build/
 *.log
+
+# === Claude Code local state / local-only workspace ===
+.claude/*
+!.claude/settings.json
+!.claude/skills/
+!.claude/rules/
+!.claude/agents/
+!.claude/hooks/
+local/
